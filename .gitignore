@@ -1,24 +1,61 @@
-# Archivos generados por ESP-IDF
-**/build*/
-**/sdkconfig.old
+# Airecito — archivos generados o específicos de cada computadora
+
+# ESP-IDF: salida de compilación y configuración local.
+**/build/
 **/sdkconfig
+**/sdkconfig.old
 !**/sdkconfig.defaults
 **/managed_components/
-**/dependencies.lock
+# dependencies.lock se conserva en Git para fijar versiones reproducibles.
 
-# Binarios y salidas de compilación
+# PlatformIO.
+**/.pio/
+
+# Artefactos de compilación (ESP-IDF y herramientas auxiliares).
 *.bin
 *.elf
 *.map
+*.o
+*.a
+*.out
 *.pyc
+*.pyo
+*.pyd
 **/__pycache__/
 
-# Logs y archivos temporales
+# Cachés y entornos de desarrollo Python.
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.venv/
+**/venv/
+**/env/
+*.egg-info/
+
+# Salidas generadas de CMake.
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/install_manifest.txt
+**/compile_commands.json
+
+# Registros, archivos temporales y respaldo.
 *.log
 *.tmp
 *.bak
 *.swp
+*.swo
+*~
 
-# Configuración específica de una computadora
+# Archivos del sistema operativo.
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Preferencias locales de IDE/editor.
 **/settings-DESKTOP-*.json
 **/settings-LAPTOP-*.json
+*.user
+*.suo
+*.sln.docstates
